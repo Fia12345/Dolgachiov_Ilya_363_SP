@@ -8,7 +8,7 @@ type Book struct {
     Author string json:"author"
     ISBN   string json:"isbn"
     Year   int    json:"year"
-    Status string json:"status" // Available / Issued
+    Status string json:"status" 
 }
 
-[span_1](start_span)// Добавьте сюда структуры User и Issue согласно ТЗ[span_1](end_span)
+[span_1](start_span)
